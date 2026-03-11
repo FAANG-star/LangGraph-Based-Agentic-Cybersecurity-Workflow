@@ -21,7 +21,6 @@ This document provides a detailed overview of the Agentic Cybersecurity Pipeline
 - [Technologies Used](#technologies-used)
 - [Testing & Verification](#testing--verification)
 - [Code Structure](#code-structure)
-- [License](#license)
 
 ---
 
@@ -249,11 +248,6 @@ The project is organized into several key modules:
 
 Each module is designed to operate independently while contributing to the overall security assessment workflow.
 
----
-
-## License
-
-This project is licensed under the [MIT License](LICENSE).
 
 ---
 
